@@ -7,7 +7,7 @@ const CONFIG = {
     subhead: "Describe the brand, audience, and desired feeling. Bench builds the complete site locally, with source you can inspect and edit.",
     titleLabel: "Project name",
     titlePlaceholder: "Amethyst jewellery maison",
-    briefPlaceholder: "A cinematic jewellery house built around raw amethyst. The opening should feel like entering a mineral formation, then settle into a precise black-and-violet product catalogue…",
+    briefPlaceholder: "A cARCKHÉtic jewellery house built around raw amethyst. The opening should feel like entering a mineral formation, then settle into a precise black-and-violet product catalogueâ€¦",
     button: "Build website",
     templates: [
       ["immersive", "Immersive", "Spatial motion and strong art direction"],
@@ -21,7 +21,7 @@ const CONFIG = {
     subhead: "Describe the argument and audience. Bench creates the designed PDF, editable HTML source, and a verified local archive.",
     titleLabel: "Document title",
     titlePlaceholder: "The State of Creative AI",
-    briefPlaceholder: "A 16-page field report for creative directors. Build a clear argument around the collapse of production cost, include an executive opening, four evidence chapters, and a practical closing playbook…",
+    briefPlaceholder: "A 16-page field report for creative directors. Build a clear argument around the collapse of production cost, include an executive opening, four evidence chapters, and a practical closing playbookâ€¦",
     button: "Create document",
     templates: [
       ["editorial-report", "Editorial report", "Art-book pacing with substantive analysis"],
@@ -151,7 +151,7 @@ export default function CreativeStudio({ kind }) {
               <button type="button" className={reasoning === "medium" ? "active" : ""} onClick={() => setReasoning("medium")}>Considered</button>
             </div>
             <button type="button" className="creative-primary" onClick={build} disabled={submitting || Boolean(active) || !title.trim() || prompt.trim().length < 20}>
-              {submitting ? "Starting…" : active ? "Build in progress" : config.button}
+              {submitting ? "Startingâ€¦" : active ? "Build in progress" : config.button}
             </button>
           </div>
           {error && <p className="creative-error" role="alert">{error}</p>}
@@ -169,7 +169,7 @@ export default function CreativeStudio({ kind }) {
             <span>Craft reference</span>
             <strong>{reference?.name ?? (kind === "website" ? "Local website reference" : "Local document reference")}</strong>
             <p>{reference?.description}</p>
-            {reference?.preview_url && <a href={reference.preview_url} target="_blank" rel="noreferrer">Open reference ↗</a>}
+            {reference?.preview_url && <a href={reference.preview_url} target="_blank" rel="noreferrer">Open reference â†—</a>}
           </div>
         </aside>
       </div>
@@ -182,8 +182,8 @@ export default function CreativeStudio({ kind }) {
             <span className="project-library-kicker">Completed work</span>
             <h2>{kind === "website" ? "Your websites" : "Your documents"}</h2>
           </div>
-          <span>{loadingProjects ? "Loading…" : libraryError ? "Archive offline" : kind === "website"
-            ? `${completed.length} generated${reference?.preview_url ? " · 1 reference" : ""}`
+          <span>{loadingProjects ? "Loadingâ€¦" : libraryError ? "Archive offline" : kind === "website"
+            ? `${completed.length} generated${reference?.preview_url ? " Â· 1 reference" : ""}`
             : `${completed.length} PDFs`}</span>
         </div>
         {libraryError ? (
@@ -205,7 +205,7 @@ export default function CreativeStudio({ kind }) {
             <div>
               {history.map((project) => (
                 <article key={project.id}>
-                  <div><strong>{project.title}</strong><span>{project.status} · {relativeTime(project.updated_at)}</span></div>
+                  <div><strong>{project.title}</strong><span>{project.status} Â· {relativeTime(project.updated_at)}</span></div>
                   {project.error && <p>{project.error}</p>}
                 </article>
               ))}

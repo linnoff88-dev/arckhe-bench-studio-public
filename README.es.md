@@ -1,69 +1,69 @@
-<div align="center">
+﻿<div align="center">
 
 # Bench Studio
 
-**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
+**ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
 
 ### Deja de alquilar la interfaz. Haz tuya la capa creativa.
 
-Un estudio creativo local primero para imágenes, videos, sitios web, PDFs con diseño y flujos de trabajo con agentes de IA.
+Un estudio creativo local primero para imÃ¡genes, videos, sitios web, PDFs con diseÃ±o y flujos de trabajo con agentes de IA.
 
 [![MIT License](https://img.shields.io/badge/license-MIT-6D7CFF.svg)](LICENSE)
 ![Node 22.5+](https://img.shields.io/badge/node-22.5%2B-171A21.svg)
 ![37 model routes](https://img.shields.io/badge/model_routes-37-6D7CFF.svg)
 ![MCP ready](https://img.shields.io/badge/MCP-ready-171A21.svg)
 
-**[Inicio rápido](#run-it-in-three-minutes)** · **[Cómo funciona](#the-system-in-30-seconds)** · **[Conectar un agente](#use-it-from-claude-codex-or-cursor)** · **[Seguridad](SECURITY.md)**
+**[Inicio rÃ¡pido](#run-it-in-three-minutes)** Â· **[CÃ³mo funciona](#the-system-in-30-seconds)** Â· **[Conectar un agente](#use-it-from-claude-codex-or-cursor)** Â· **[Seguridad](SECURITY.md)**
 
 </div>
 
-## 📖 Guía de uso
+## ðŸ“– GuÃ­a de uso
 
-Guía completa (landing + paso a paso): **https://inematds.github.io/bench-studio-public/guia/es/**
+GuÃ­a completa (landing + paso a paso): **https://linnoff88-dev.github.io/
 
 ![Bench Studio model catalog](docs/bench-studio-models.png)
 
-Bench Studio reúne **37 rutas seleccionadas para imágenes y videos**, refinamiento de prompts,
+Bench Studio reÃºne **37 rutas seleccionadas para imÃ¡genes y videos**, refinamiento de prompts,
 controles adaptados a las capacidades, custodia local de archivos y un registro transparente de costos
 en una sola interfaz. Claude, Codex, Cursor
-y otros clientes compatibles también pueden acceder al mismo sistema a través de MCP.
+y otros clientes compatibles tambiÃ©n pueden acceder al mismo sistema a travÃ©s de MCP.
 
-Tus claves permanecen en el servidor de tu máquina. Puedes editar tus prompts antes de
+Tus claves permanecen en el servidor de tu mÃ¡quina. Puedes editar tus prompts antes de
 gastar. Tus resultados se duplican localmente. Tus costos se registran en unidades reales
-en lugar de desaparecer en créditos misteriosos.
+en lugar de desaparecer en crÃ©ditos misteriosos.
 
 > [!NOTE]
-> Esta es la distribución pública depurada. No incluye historial de generación,
+> Esta es la distribuciÃ³n pÃºblica depurada. No incluye historial de generaciÃ³n,
 > cargas, base de datos privada, rutas personales, credenciales ni artefactos
-> de compilación locales. Tu archivo comienza vacío.
+> de compilaciÃ³n locales. Tu archivo comienza vacÃ­o.
 
-## Por qué existe
+## Por quÃ© existe
 
-La mayoría de los productos de IA creativa combinan cinco componentes útiles —acceso a modelos, mejora de prompts, enrutamiento, almacenamiento y facturación— y luego ocultan las conexiones detrás de un plan mensual.
-Bench mantiene la comodidad y permite inspeccionar cada conexión.
+La mayorÃ­a de los productos de IA creativa combinan cinco componentes Ãºtiles â€”acceso a modelos, mejora de prompts, enrutamiento, almacenamiento y facturaciÃ³nâ€” y luego ocultan las conexiones detrÃ¡s de un plan mensual.
+Bench mantiene la comodidad y permite inspeccionar cada conexiÃ³n.
 
-| En lugar de… | Bench te ofrece… |
+| En lugar deâ€¦ | Bench te ofreceâ€¦ |
 | --- | --- |
 | La hoja de ruta de modelos de un proveedor | Un registro seleccionado que puedes ampliar o reemplazar |
-| Una caja de carga genérica | Controles derivados de las entradas que acepta cada endpoint |
-| Una reescritura invisible del prompt | Un borrador editable y específico para el modelo antes del envío |
-| Créditos abstractos | Una estimación previa y metadatos del gasto registrado |
-| Resultados atrapados en la galería de una cuenta | Archivos duplicados localmente y metadatos duraderos |
-| Un flujo de trabajo limitado a la interfaz | Las mismas capacidades a través de la interfaz y MCP |
-| Esperar la siguiente función | Código fuente que puedes inspeccionar, cambiar y ampliar |
+| Una caja de carga genÃ©rica | Controles derivados de las entradas que acepta cada endpoint |
+| Una reescritura invisible del prompt | Un borrador editable y especÃ­fico para el modelo antes del envÃ­o |
+| CrÃ©ditos abstractos | Una estimaciÃ³n previa y metadatos del gasto registrado |
+| Resultados atrapados en la galerÃ­a de una cuenta | Archivos duplicados localmente y metadatos duraderos |
+| Un flujo de trabajo limitado a la interfaz | Las mismas capacidades a travÃ©s de la interfaz y MCP |
+| Esperar la siguiente funciÃ³n | CÃ³digo fuente que puedes inspeccionar, cambiar y ampliar |
 
-Bench **no** es dueño de los modelos subyacentes. Te da el control de la capa portátil que conecta tus ideas, herramientas, proveedores, archivos y costos.
+Bench **no** es dueÃ±o de los modelos subyacentes. Te da el control de la capa portÃ¡til que conecta tus ideas, herramientas, proveedores, archivos y costos.
 
-## Ejecútalo en tres minutos
+## EjecÃºtalo en tres minutos
 
 ### Lo que necesitas
 
 - Node.js **22.5+**; se recomienda Node 24 porque Bench usa `node:sqlite`.
 - npm.
-- Una clave de API de [fal.ai](https://fal.ai/) para generar imágenes y videos.
-- Google Chrome para imprimir PDFs y hacer una revisión visual previa.
+- Una clave de API de [fal.ai](https://fal.ai/) para generar imÃ¡genes y videos.
+- Google Chrome para imprimir PDFs y hacer una revisiÃ³n visual previa.
 - Opcional: una clave de API de Google para refinar prompts.
-- Opcional: una instalación de Codex con sesión iniciada para crear sitios web y documentos.
+- Opcional: una instalaciÃ³n de Codex con sesiÃ³n iniciada para crear sitios web y documentos.
 
 ### 1. Clona e instala
 
@@ -73,7 +73,7 @@ cd bench-studio-public
 npm install
 ```
 
-### 2. Añade credenciales del lado del servidor
+### 2. AÃ±ade credenciales del lado del servidor
 
 Bench lee las credenciales desde `~/.env`. Nunca pongas claves de proveedores en variables de Vite ni las confirmes en el repositorio.
 
@@ -83,7 +83,7 @@ GOOGLE_API_KEY=<your-optional-google-key>
 ```
 
 `FAL_KEY` es obligatorio para generar contenido multimedia. Sin `GOOGLE_API_KEY`, Bench
-sigue funcionando y envía tu prompt original sin refinarlo.
+sigue funcionando y envÃ­a tu prompt original sin refinarlo.
 
 ### 3. Inicia el estudio
 
@@ -93,28 +93,28 @@ npm run dev
 
 Abre **[http://localhost:5200](http://localhost:5200)**.
 
-| Servicio | Dirección |
+| Servicio | DirecciÃ³n |
 | --- | --- |
 | Studio | `http://localhost:5200` |
 | API local | `http://localhost:8787` |
 | Resumen de estado y capacidades | `http://localhost:8787/api/health` |
 
-Si alguno de los puertos está ocupado:
+Si alguno de los puertos estÃ¡ ocupado:
 
 ```bash
 PORT=8790 BENCH_API_PORT=8790 BENCH_WEB_PORT=5201 npm run dev
 ```
 
-## Qué puedes crear
+## QuÃ© puedes crear
 
-| Espacio de trabajo | Qué ofrece |
+| Espacio de trabajo | QuÃ© ofrece |
 | --- | --- |
-| **Create** | Imágenes y videos con referencias adaptadas al modelo, controles, borradores de prompts editables, cotizaciones, progreso y resultados integrados. |
-| **Model catalog** | Rutas seleccionadas de texto a imagen, edición de imágenes, texto a video, imagen a video y video de referencia. |
+| **Create** | ImÃ¡genes y videos con referencias adaptadas al modelo, controles, borradores de prompts editables, cotizaciones, progreso y resultados integrados. |
+| **Model catalog** | Rutas seleccionadas de texto a imagen, ediciÃ³n de imÃ¡genes, texto a video, imagen a video y video de referencia. |
 | **Results** | Un archivo local con el prompt enviado, el modelo, la URL del proveedor, el archivo local y el costo registrado. |
-| **Websites** | Sitios estáticos originales con código fuente editable, una vista previa local y un paquete descargable. |
-| **Documents** | PDFs con diseño, basados en HTML editable, impresión con Chromium y revisión previa de desbordamiento. |
-| **Connect** | Configuración de MCP adaptada a la máquina y una skill portátil para agentes compatibles. |
+| **Websites** | Sitios estÃ¡ticos originales con cÃ³digo fuente editable, una vista previa local y un paquete descargable. |
+| **Documents** | PDFs con diseÃ±o, basados en HTML editable, impresiÃ³n con Chromium y revisiÃ³n previa de desbordamiento. |
+| **Connect** | ConfiguraciÃ³n de MCP adaptada a la mÃ¡quina y una skill portÃ¡til para agentes compatibles. |
 
 ![Bench Studio create workspace](docs/bench-studio-create.png)
 
@@ -122,7 +122,7 @@ PORT=8790 BENCH_API_PORT=8790 BENCH_WEB_PORT=5201 npm run dev
 
 ```mermaid
 flowchart LR
-    Idea["Tu idea"] --> Client{"¿Cómo quieres trabajar?"}
+    Idea["Tu idea"] --> Client{"Â¿CÃ³mo quieres trabajar?"}
     Client -->|Crear manualmente| UI["Estudio React"]
     Client -->|Delegar a un agente| MCP["Servidor MCP"]
 
@@ -131,14 +131,14 @@ flowchart LR
 
     API --> Prompt["Refinamiento de prompts editable"]
     API --> Router["Enrutador adaptado a las capacidades"]
-    API --> Quote["Motor de cotización y precios"]
+    API --> Quote["Motor de cotizaciÃ³n y precios"]
 
     Prompt --> Router
     Router --> Fal["API de modelos de fal.ai"]
     Fal --> Mirror["Copia local de archivos multimedia"]
 
     API --> Projects["Ejecutor de sitios web y PDFs"]
-    Projects --> Archive["Código fuente de proyectos inspeccionable"]
+    Projects --> Archive["CÃ³digo fuente de proyectos inspeccionable"]
 
     Quote --> Ledger[("Registro local SQLite")]
     Mirror --> Ledger
@@ -146,31 +146,31 @@ flowchart LR
 ```
 
 El navegador nunca recibe secretos de proveedores. Se comunica con un servicio local que
-valida las cargas específicas de cada modelo, administra las credenciales, transmite el progreso, duplica
+valida las cargas especÃ­ficas de cada modelo, administra las credenciales, transmite el progreso, duplica
 los artefactos y registra metadatos duraderos.
 
-## Elige la estrategia de conexión adecuada
+## Elige la estrategia de conexiÃ³n adecuada
 
-Bench usa un agregador porque un único modelo de autenticación y cola es la forma
-práctica de admitir un catálogo amplio e intercambiable. No es la
-única arquitectura válida.
+Bench usa un agregador porque un Ãºnico modelo de autenticaciÃ³n y cola es la forma
+prÃ¡ctica de admitir un catÃ¡logo amplio e intercambiable. No es la
+Ãºnica arquitectura vÃ¡lida.
 
 ```mermaid
 flowchart TB
-    Need{"¿Qué necesitas realmente?"}
+    Need{"Â¿QuÃ© necesitas realmente?"}
     Need -->|Un modelo estable| Direct["Usa su API oficial"]
     Need -->|Muchos modelos intercambiables| Bench["Usa Bench + un agregador"]
 
     Direct --> D1["Posiblemente, el menor precio por ruta"]
-    Direct --> D2["Una integración por proveedor"]
-    Direct --> D3["Ideal para un flujo de trabajo específico"]
+    Direct --> D2["Una integraciÃ³n por proveedor"]
+    Direct --> D3["Ideal para un flujo de trabajo especÃ­fico"]
 
-    Bench --> B1["Un solo modelo de autenticación y cola"]
+    Bench --> B1["Un solo modelo de autenticaciÃ³n y cola"]
     Bench --> B2["Controles y registros coherentes"]
     Bench --> B3["Ideal para un estudio flexible"]
 ```
 
-Un agregador no siempre es la opción más barata. Bench hace explícito ese costo de conveniencia en vez de llamarlo «recargo cero».
+Un agregador no siempre es la opciÃ³n mÃ¡s barata. Bench hace explÃ­cito ese costo de conveniencia en vez de llamarlo Â«recargo ceroÂ».
 
 ## Una solicitud, de la idea al comprobante
 
@@ -184,161 +184,161 @@ sequenceDiagram
 
     U->>B: Describe el resultado
     B->>R: Selecciona un modelo e inspecciona las entradas aceptadas
-    R-->>B: Controles, límites y unidad de precio
-    B-->>U: Prompt editable y estimación previa
-    U->>B: Aprueba la generación
-    B->>F: Carga validada y específica del modelo
+    R-->>B: Controles, lÃ­mites y unidad de precio
+    B-->>U: Prompt editable y estimaciÃ³n previa
+    U->>B: Aprueba la generaciÃ³n
+    B->>F: Carga validada y especÃ­fica del modelo
     F-->>B: Progreso de la cola y URL del resultado
     B->>L: Duplica los archivos multimedia y guarda los metadatos
     B-->>U: Resultado local, resultado del proveedor y costo registrado
 ```
 
-Bench registra lo que se envió. Nunca afirma que una referencia adjunta influyó en un resultado solo porque una API aceptó el campo; la fidelidad creativa aún requiere revisión humana.
+Bench registra lo que se enviÃ³. Nunca afirma que una referencia adjunta influyÃ³ en un resultado solo porque una API aceptÃ³ el campo; la fidelidad creativa aÃºn requiere revisiÃ³n humana.
 
-## Inteligencia sobre los modelos, no un menú desplegable lleno de URLs
+## Inteligencia sobre los modelos, no un menÃº desplegable lleno de URLs
 
 Cada endpoint tiene supuestos distintos. Algunos aceptan una imagen, otros aceptan
-una lista, algunos requieren un fotograma inicial y otros no aceptan referencias. Bench mantiene el descubrimiento separado de la admisión para producción:
+una lista, algunos requieren un fotograma inicial y otros no aceptan referencias. Bench mantiene el descubrimiento separado de la admisiÃ³n para producciÃ³n:
 
 ```mermaid
 flowchart LR
-    Catalog["Catálogo en vivo del proveedor"] --> Discover["Instantánea de descubrimiento"]
+    Catalog["CatÃ¡logo en vivo del proveedor"] --> Discover["InstantÃ¡nea de descubrimiento"]
     Discover --> Evidence["Evidencia de esquemas y precios"]
-    Evidence --> Review{"¿Es seguro para producción?"}
-    Review -->|Todavía no| Observe["Mantenerlo observable"]
-    Review -->|Sí| Registry["Registro seleccionado"]
+    Evidence --> Review{"Â¿Es seguro para producciÃ³n?"}
+    Review -->|TodavÃ­a no| Observe["Mantenerlo observable"]
+    Review -->|SÃ­| Registry["Registro seleccionado"]
     Registry --> UI["Controles de interfaz pertinentes"]
     Registry --> MCP["Entradas MCP validadas"]
 ```
 
-Esto evita que un modelo recién publicado, renombrado o con especificaciones incompletas interrumpa silenciosamente un flujo de trabajo de pago.
+Esto evita que un modelo reciÃ©n publicado, renombrado o con especificaciones incompletas interrumpa silenciosamente un flujo de trabajo de pago.
 
 ## El refinamiento de prompts permanece visible
 
 1. Escribe una solicitud creativa normal.
-2. Bench añade la estructura que probablemente entenderá el modelo seleccionado.
+2. Bench aÃ±ade la estructura que probablemente entenderÃ¡ el modelo seleccionado.
 3. Revisa el prompt reescrito como borrador editable.
-4. Cámbialo o recházalo antes de gastar nada.
+4. CÃ¡mbialo o rechÃ¡zalo antes de gastar nada.
 5. Guarda el prompt final enviado junto con el resultado.
 
-Si no hay una clave de Google configurada, el prompt original se envía sin cambios
-y la interfaz informa que el refinamiento está desactivado.
+Si no hay una clave de Google configurada, el prompt original se envÃ­a sin cambios
+y la interfaz informa que el refinamiento estÃ¡ desactivado.
 
-## Transparencia de costos sin cálculos publicitarios
+## Transparencia de costos sin cÃ¡lculos publicitarios
 
-Antes del envío, Bench estima el costo a partir de la unidad de precio del modelo y los
-parámetros solicitados. Al finalizar, registra el monto facturado cuando el proveedor expone suficientes datos del comprobante.
+Antes del envÃ­o, Bench estima el costo a partir de la unidad de precio del modelo y los
+parÃ¡metros solicitados. Al finalizar, registra el monto facturado cuando el proveedor expone suficientes datos del comprobante.
 
 ```mermaid
 flowchart LR
-    Params["Modelo + duración + resolución + cantidad"] --> Estimate["Estimación previa"]
-    Estimate --> Approval["Aprobación explícita"]
-    Approval --> Run["Ejecución del proveedor"]
+    Params["Modelo + duraciÃ³n + resoluciÃ³n + cantidad"] --> Estimate["EstimaciÃ³n previa"]
+    Estimate --> Approval["AprobaciÃ³n explÃ­cita"]
+    Approval --> Run["EjecuciÃ³n del proveedor"]
     Run --> Record["Costo registrado + nivel de confianza"]
 ```
 
-Los precios cambian. Las estimaciones no son garantías. Bench distingue entre valores estimados,
+Los precios cambian. Las estimaciones no son garantÃ­as. Bench distingue entre valores estimados,
 medidos y registrados, en vez de presentar los tres como si fueran el mismo dato.
 
-## Los límites de tus datos locales
+## Los lÃ­mites de tus datos locales
 
-El repositorio comienza sin directorio `data/`. Bench lo crea en la primera ejecución:
+El repositorio comienza sin directorio `data/`. Bench lo crea en la primera ejecuciÃ³n:
 
 ```text
 data/
-├── bench.db              # generaciones, recursos, gastos y proyectos
-├── inputs/               # cargas duplicadas localmente
-├── outputs/              # generaciones duplicadas localmente
-├── previews/             # carteles locales de video
-└── projects/             # archivos fuente de sitios web y documentos
+â”œâ”€â”€ bench.db              # generaciones, recursos, gastos y proyectos
+â”œâ”€â”€ inputs/               # cargas duplicadas localmente
+â”œâ”€â”€ outputs/              # generaciones duplicadas localmente
+â”œâ”€â”€ previews/             # carteles locales de video
+â””â”€â”€ projects/             # archivos fuente de sitios web y documentos
 ```
 
 Git ignora todo el directorio. Al eliminar un resultado, se borran su registro en la base de datos local y sus archivos duplicados. Esto no significa que se eliminen las copias que conserve un proveedor externo de modelos.
 
 ```mermaid
 flowchart LR
-    Browser["Interfaz del navegador\nsin claves de proveedores"] --> Local["API loopback\nclaves + validación"]
+    Browser["Interfaz del navegador\nsin claves de proveedores"] --> Local["API loopback\nclaves + validaciÃ³n"]
     Agent["Cliente MCP local"] --> Local
     Local --> Provider["Proveedor externo de modelos"]
     Local --> Disk["SQLite local + archivos"]
 ```
 
-## Úsalo desde Claude, Codex o Cursor
+## Ãšsalo desde Claude, Codex o Cursor
 
-Inicia Bench, abre **Connect**, elige tu cliente y copia la configuración generada. Bench inserta la ruta absoluta correcta para la máquina actual;
-el repositorio no incluye el directorio personal de ningún usuario.
+Inicia Bench, abre **Connect**, elige tu cliente y copia la configuraciÃ³n generada. Bench inserta la ruta absoluta correcta para la mÃ¡quina actual;
+el repositorio no incluye el directorio personal de ningÃºn usuario.
 
-El servidor MCP ofrece once herramientas específicas para:
+El servidor MCP ofrece once herramientas especÃ­ficas para:
 
 - descubrir modelos e inspeccionar contratos de capacidades;
 - cargar archivos multimedia locales de referencia;
-- generar imágenes y videos;
+- generar imÃ¡genes y videos;
 - consultar resultados, vistas previas y gastos;
 - crear y consultar proyectos de sitios web o documentos;
 - recuperar artefactos de proyectos locales.
 
-La skill incluida en `integrations/skills/bench-studio/` ofrece criterios y orientación para los flujos de trabajo. MCP proporciona la capa de ejecución en vivo.
+La skill incluida en `integrations/skills/bench-studio/` ofrece criterios y orientaciÃ³n para los flujos de trabajo. MCP proporciona la capa de ejecuciÃ³n en vivo.
 
 ## Mapa del proyecto
 
 ```text
 bench-studio-public/
-├── src/                     # Interfaz React
-├── server/
-│   ├── server.mjs           # API loopback y orquestación
-│   ├── mcp.mjs              # Servidor MCP por stdio
-│   ├── registry.json        # Lista de modelos seleccionados para producción
-│   ├── capabilities.json    # Contratos de entradas aceptadas
-│   ├── profiles/            # Inteligencia sobre prompts y precios
-│   └── mcp-app/             # Interfaz MCP integrada
-├── integrations/
-│   ├── skills/bench-studio/ # Skill portátil de flujo de trabajo para agentes
-│   └── macos/               # Plantillas opcionales de launch-agent
-├── tests/                   # Contratos, persistencia, API, accesibilidad y E2E
-├── docs/                    # Recursos multimedia del README público
-├── .env.example             # Solo valores de marcador
-└── package.json
+â”œâ”€â”€ src/                     # Interfaz React
+â”œâ”€â”€ server/
+â”‚   â”œâ”€â”€ server.mjs           # API loopback y orquestaciÃ³n
+â”‚   â”œâ”€â”€ mcp.mjs              # Servidor MCP por stdio
+â”‚   â”œâ”€â”€ registry.json        # Lista de modelos seleccionados para producciÃ³n
+â”‚   â”œâ”€â”€ capabilities.json    # Contratos de entradas aceptadas
+â”‚   â”œâ”€â”€ profiles/            # Inteligencia sobre prompts y precios
+â”‚   â””â”€â”€ mcp-app/             # Interfaz MCP integrada
+â”œâ”€â”€ integrations/
+â”‚   â”œâ”€â”€ skills/bench-studio/ # Skill portÃ¡til de flujo de trabajo para agentes
+â”‚   â””â”€â”€ macos/               # Plantillas opcionales de launch-agent
+â”œâ”€â”€ tests/                   # Contratos, persistencia, API, accesibilidad y E2E
+â”œâ”€â”€ docs/                    # Recursos multimedia del README pÃºblico
+â”œâ”€â”€ .env.example             # Solo valores de marcador
+â””â”€â”€ package.json
 ```
 
-## Comandos útiles
+## Comandos Ãºtiles
 
-| Comando | Propósito |
+| Comando | PropÃ³sito |
 | --- | --- |
 | `npm run dev` | Iniciar la API local y la interfaz web. |
-| `npm run build` | Compilar la aplicación web para producción. |
+| `npm run build` | Compilar la aplicaciÃ³n web para producciÃ³n. |
 | `npm run registry` | Reconstruir el registro seleccionado de modelos. |
 | `npm run capabilities` | Reconstruir el manifiesto de capacidades. |
-| `npm run catalog:sync` | Actualizar la información del catálogo del proveedor y la evidencia de precios. |
+| `npm run catalog:sync` | Actualizar la informaciÃ³n del catÃ¡logo del proveedor y la evidencia de precios. |
 | `npm run mcp` | Iniciar el servidor MCP por stdio. |
 | `npm run test:contracts` | Ejecutar pruebas de API, persistencia y contratos de modelos. |
 | `npm run test:mcp` | Probar el descubrimiento de MCP y el comportamiento multimedia. |
 | `npm run test:e2e` | Ejecutar recorridos del navegador y verificaciones de accesibilidad. |
-| `npm run test:release` | Ejecutar toda la validación de la versión. |
+| `npm run test:release` | Ejecutar toda la validaciÃ³n de la versiÃ³n. |
 
 ## Seguridad y privacidad
 
-- La API se enlaza a loopback de forma predeterminada. No la expongas públicamente sin autenticación y un modelo de amenazas deliberado.
+- La API se enlaza a loopback de forma predeterminada. No la expongas pÃºblicamente sin autenticaciÃ³n y un modelo de amenazas deliberado.
 - Las claves se leen del lado del servidor desde `~/.env` y nunca se devuelven a la interfaz.
-- `.env*` está ignorado, excepto `.env.example`, que solo contiene valores de marcador.
+- `.env*` estÃ¡ ignorado, excepto `.env.example`, que solo contiene valores de marcador.
 - Se ignoran los datos locales, informes, compilaciones generadas, resultados de pruebas y traspasos.
-- Un proveedor externo puede conservar los archivos multimedia generados según sus términos.
-- La creación de sitios web y documentos puede invocar un agente de programación autenticado localmente. Revisa el código fuente generado antes de publicarlo.
+- Un proveedor externo puede conservar los archivos multimedia generados segÃºn sus tÃ©rminos.
+- La creaciÃ³n de sitios web y documentos puede invocar un agente de programaciÃ³n autenticado localmente. Revisa el cÃ³digo fuente generado antes de publicarlo.
 
 Lee [SECURITY.md](SECURITY.md) antes de exponer, modificar o redistribuir el servicio.
 
-## Límites claros
+## LÃ­mites claros
 
 - Bench es una herramienta local para un solo usuario, no un producto SaaS alojado para varios clientes.
-- El registro se selecciona intencionalmente; que un modelo aparezca en el catálogo no garantiza su admisión en producción.
+- El registro se selecciona intencionalmente; que un modelo aparezca en el catÃ¡logo no garantiza su admisiÃ³n en producciÃ³n.
 - Las entradas aceptadas no garantizan fidelidad creativa.
-- Los sitios web se generan como contenido estático por diseño.
-- La creación de PDFs depende de una instalación local de Chrome.
-- La disponibilidad y los precios de los modelos pueden cambiar después de sincronizar el catálogo.
-- Ser dueño de la capa implica mantener una pequeña pieza de software.
+- Los sitios web se generan como contenido estÃ¡tico por diseÃ±o.
+- La creaciÃ³n de PDFs depende de una instalaciÃ³n local de Chrome.
+- La disponibilidad y los precios de los modelos pueden cambiar despuÃ©s de sincronizar el catÃ¡logo.
+- Ser dueÃ±o de la capa implica mantener una pequeÃ±a pieza de software.
 
-## Confianza en la versión
+## Confianza en la versiÃ³n
 
-La validación de la versión cubre compilaciones de producción, contratos de API y base de datos, descubrimiento de MCP, recorridos del navegador, accesibilidad, adaptación a distintos tamaños de pantalla, estados de error, transiciones entre modelos e instantáneas visuales.
+La validaciÃ³n de la versiÃ³n cubre compilaciones de producciÃ³n, contratos de API y base de datos, descubrimiento de MCP, recorridos del navegador, accesibilidad, adaptaciÃ³n a distintos tamaÃ±os de pantalla, estados de error, transiciones entre modelos e instantÃ¡neas visuales.
 
 ```bash
 npm run test:release
@@ -346,7 +346,7 @@ npm run test:release
 
 ## Licencia
 
-Bench Studio Public está disponible bajo la [Licencia MIT](LICENSE).
+Bench Studio Public estÃ¡ disponible bajo la [Licencia MIT](LICENSE).
 
 ---
 

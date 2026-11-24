@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
 
 # Bench Studio
 
@@ -19,7 +19,7 @@ A local-first creative studio for images, videos, websites, designed PDFs, and A
 
 ## ðŸ“– Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/bench-studio-public/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/
 
 ![Bench Studio model catalog](docs/bench-studio-models.png)
 
@@ -378,4 +378,4 @@ Bench Studio Public is available under the [MIT License](LICENSE).
 
 ---
 
-Projeto adaptado da comunidade INEMA TDS - Marca Arckhe
+Projeto adaptado da comunidade ARCKHÉ TDS - Marca Arckhe

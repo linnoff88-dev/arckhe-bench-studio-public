@@ -1,8 +1,8 @@
-<div align="center">
+﻿<div align="center">
 
 # Bench Studio
 
-**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
+**ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
 
 ### Stop renting the wrapper. Own the creative layer.
 
@@ -13,13 +13,13 @@ A local-first creative studio for images, videos, websites, designed PDFs, and A
 ![37 model routes](https://img.shields.io/badge/model_routes-37-6D7CFF.svg)
 ![MCP ready](https://img.shields.io/badge/MCP-ready-171A21.svg)
 
-**[Quick start](#run-it-in-three-minutes)** · **[How it works](#the-system-in-30-seconds)** · **[Connect an agent](#use-it-from-claude-codex-or-cursor)** · **[Security](SECURITY.md)**
+**[Quick start](#run-it-in-three-minutes)** Â· **[How it works](#the-system-in-30-seconds)** Â· **[Connect an agent](#use-it-from-claude-codex-or-cursor)** Â· **[Security](SECURITY.md)**
 
 </div>
 
-## 📖 User guide
+## ðŸ“– User guide
 
-Complete guide (landing page + step-by-step instructions): **https://inematds.github.io/bench-studio-public/guia/en/**
+Complete guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/
 
 ![Bench Studio model catalog](docs/bench-studio-models.png)
 
@@ -39,11 +39,11 @@ units instead of disappearing into mystery credits.
 
 ## Why this exists
 
-Most creative AI products combine five useful pieces—model access, prompt
-polish, routing, storage, and billing—then hide the seams behind a monthly plan.
+Most creative AI products combine five useful piecesâ€”model access, prompt
+polish, routing, storage, and billingâ€”then hide the seams behind a monthly plan.
 Bench keeps the convenience while making every seam inspectable.
 
-| Instead of… | Bench gives you… |
+| Instead ofâ€¦ | Bench gives youâ€¦ |
 | --- | --- |
 | One provider's model roadmap | A curated registry you can add to or replace |
 | A generic upload box | Controls derived from each endpoint's accepted inputs |
@@ -174,7 +174,7 @@ flowchart TB
 ```
 
 An aggregator may not always be the cheapest route. Bench makes that tradeoff
-explicit instead of calling it “zero markup.”
+explicit instead of calling it â€œzero markup.â€
 
 ## One request, from idea to receipt
 
@@ -255,11 +255,11 @@ The repository starts with no `data/` directory. Bench creates it on first run:
 
 ```text
 data/
-├── bench.db              # generations, assets, spend, and projects
-├── inputs/               # mirrored uploads
-├── outputs/              # mirrored generations
-├── previews/             # local video posters
-└── projects/             # website and document source files
+â”œâ”€â”€ bench.db              # generations, assets, spend, and projects
+â”œâ”€â”€ inputs/               # mirrored uploads
+â”œâ”€â”€ outputs/              # mirrored generations
+â”œâ”€â”€ previews/             # local video posters
+â””â”€â”€ projects/             # website and document source files
 ```
 
 The entire directory is ignored by Git. Deleting a result removes its local
@@ -296,21 +296,21 @@ workflow guidance. MCP provides the live execution layer.
 
 ```text
 bench-studio-public/
-├── src/                     # React interface
-├── server/
-│   ├── server.mjs           # loopback API and orchestration
-│   ├── mcp.mjs              # stdio MCP server
-│   ├── registry.json        # curated production roster
-│   ├── capabilities.json    # accepted-input contracts
-│   ├── profiles/            # prompt and pricing intelligence
-│   └── mcp-app/             # embedded MCP interface
-├── integrations/
-│   ├── skills/bench-studio/ # portable agent workflow skill
-│   └── macos/               # optional launch-agent templates
-├── tests/                   # contracts, persistence, API, a11y, and E2E
-├── docs/                    # public README media
-├── .env.example             # placeholders only
-└── package.json
+â”œâ”€â”€ src/                     # React interface
+â”œâ”€â”€ server/
+â”‚   â”œâ”€â”€ server.mjs           # loopback API and orchestration
+â”‚   â”œâ”€â”€ mcp.mjs              # stdio MCP server
+â”‚   â”œâ”€â”€ registry.json        # curated production roster
+â”‚   â”œâ”€â”€ capabilities.json    # accepted-input contracts
+â”‚   â”œâ”€â”€ profiles/            # prompt and pricing intelligence
+â”‚   â””â”€â”€ mcp-app/             # embedded MCP interface
+â”œâ”€â”€ integrations/
+â”‚   â”œâ”€â”€ skills/bench-studio/ # portable agent workflow skill
+â”‚   â””â”€â”€ macos/               # optional launch-agent templates
+â”œâ”€â”€ tests/                   # contracts, persistence, API, a11y, and E2E
+â”œâ”€â”€ docs/                    # public README media
+â”œâ”€â”€ .env.example             # placeholders only
+â””â”€â”€ package.json
 ```
 
 ## Useful commands
@@ -345,7 +345,7 @@ the service.
 
 ## Honest boundaries
 
-- Bench is a local, single-user tool—not a hosted multi-tenant SaaS product.
+- Bench is a local, single-user toolâ€”not a hosted multi-tenant SaaS product.
 - The registry is curated intentionally; catalog presence does not guarantee
   production admission.
 - Accepted inputs do not guarantee creative fidelity.
@@ -372,6 +372,6 @@ Bench Studio Public is available under the [MIT License](LICENSE).
 
 <div align="center">
 
-**The models do the heavy lifting. Bench makes the layer around them visible—and yours.**
+**The models do the heavy lifting. Bench makes the layer around them visibleâ€”and yours.**
 
 </div>
