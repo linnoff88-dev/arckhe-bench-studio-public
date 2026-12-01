@@ -295,7 +295,7 @@ workflow guidance. MCP provides the live execution layer.
 ## Project map
 
 ```text
-bench-studio-public/
+arckhe-bench-studio-public/
 â”œâ”€â”€ src/                     # React interface
 â”œâ”€â”€ server/
 â”‚   â”œâ”€â”€ server.mjs           # loopback API and orchestration

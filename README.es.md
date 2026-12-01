@@ -282,7 +282,7 @@ La skill incluida en `integrations/skills/bench-studio/` ofrece criterios y orie
 ## Mapa del proyecto
 
 ```text
-bench-studio-public/
+arckhe-bench-studio-public/
 ê¢âÅê¢ââ¬ê¢ââ¬ src/                     # Interfaz React
 ê¢âÅê¢ââ¬ê¢ââ¬ server/
 ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ server.mjs           # API loopback y orquestaciêÂ³n
