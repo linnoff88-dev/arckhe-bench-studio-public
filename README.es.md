@@ -19,7 +19,7 @@ Un estudio creativo local primero para imágenes, videos, sitios web, PDFs con d
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-bench-studio-public/
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-bench-studio-public/guia/
 
 ![Bench Studio model catalog](docs/bench-studio-models.png)
 

@@ -1,4 +1,4 @@
-[![arckhe-bench-studio-public — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-bench-studio-public/)
+[![arckhe-bench-studio-public — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-bench-studio-public/guia/)
 
 <div align="center">
 

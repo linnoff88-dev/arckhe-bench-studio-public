@@ -23,7 +23,7 @@ A local-first creative studio for images, videos, websites, designed PDFs, and A
 
 ## ðŸ“– Guia de uso
 
-Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-bench-studio-public/
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-bench-studio-public/guia/
 
 ![Bench Studio model catalog](docs/bench-studio-models.png)
 
